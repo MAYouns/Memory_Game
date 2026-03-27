@@ -1,3 +1,0 @@
-[build]
-  command = "mkdir -p public && cp src/index.html public/ && cp src/output.css public/ && cp -r dist public/ && cp -r assets public/"
-  publish = "public"
